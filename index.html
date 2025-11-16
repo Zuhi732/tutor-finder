@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TutorHub - Find Your Perfect Tutor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .reveal {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.8s ease-out, transform 0.6s ease-out;
+      }
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+      <nav
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <a href="index.html" class="text-3xl font-bold text-indigo-600"
+          >TutorHub</a
+        >
+        <div class="hidden md:flex items-center space-x-6">
+          <a href="index.html" class="text-indigo-600 font-semibold">Home</a>
+          <a
+            href="teachers.html"
+            class="text-gray-600 hover:text-indigo-600 transition"
+            >Find a Teacher</a
+          >
+          <a
+            href="join.html"
+            class="text-gray-600 hover:text-indigo-600 transition"
+            >Become a Teacher</a
+          >
+        </div>
+        <a
+          href="booking.html"
+          class="hidden md:block bg-indigo-600 text-white px-5 py-2 rounded-md font-semibold hover:bg-indigo-700 transition"
+          >Book Now</a
+        >
+        <button id="menu-btn" class="md:hidden text-2xl text-indigo-600">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+      <div id="mobile-menu" class="hidden md:hidden">
+        <a href="index.html" class="block text-center py-2 hover:bg-gray-100"
+          >Home</a
+        >
+        <a href="teachers.html" class="block text-center py-2 hover:bg-gray-100"
+          >Find a Teacher</a
+        >
+        <a href="join.html" class="block text-center py-2 hover:bg-gray-100"
+          >Become a Teacher</a
+        >
+        <a
+          href="booking.html"
+          class="block text-center py-2 bg-indigo-50 hover:bg-gray-100 text-indigo-600 font-semibold"
+          >Book Now</a
+        >
+      </div>
+    </header>
+
+    <main>
+      <section class="bg-indigo-50 py-20 md:py-32">
+        <div class="container mx-auto px-6 text-center reveal">
+          <h1
+            class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight"
+          >
+            Find the Perfect Tutor<br />For Your Child
+          </h1>
+          <p class="mt-6 text-lg text-gray-600 max-w-2xl mx-auto">
+            From Class 1 to HSC ICT, connect with verified and experienced
+            teachers today. Quality education is just a click away.
+          </p>
+          <div class="mt-10 flex justify-center gap-4">
+            <a
+              href="teachers.html"
+              class="bg-indigo-600 text-white px-8 py-4 rounded-md font-semibold hover:bg-indigo-700 transition shadow-lg text-lg"
+              >Find a Teacher</a
+            >
+            <a
+              href="join.html"
+              class="bg-white text-gray-800 px-8 py-4 rounded-md font-semibold hover:bg-gray-100 transition shadow-lg text-lg border border-gray-300"
+              >Join as a Teacher</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16 reveal">
+            <h2 class="text-4xl font-bold text-gray-900">How It Works</h2>
+            <p class="mt-4 text-lg text-gray-600">Getting started is easy.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div
+              class="bg-white p-8 rounded-lg shadow-md text-center reveal border-t-4 border-indigo-500"
+            >
+              <div class="text-5xl text-indigo-600 mb-4">
+                <i class="fa-solid fa-search"></i>
+              </div>
+              <h3 class="text-2xl font-bold mb-3">1. Search Teachers</h3>
+              <p class="text-gray-600">
+                Filter by class, subject, or location to find the best match for
+                your needs.
+              </p>
+            </div>
+            <div
+              class="bg-white p-8 rounded-lg shadow-md text-center reveal border-t-4 border-indigo-500"
+            >
+              <div class="text-5xl text-indigo-600 mb-4">
+                <i class="fa-solid fa-user-check"></i>
+              </div>
+              <h3 class="text-2xl font-bold mb-3">2. Select Your Teacher</h3>
+              <p class="text-gray-600">
+                Review teacher profiles, experience, and their teaching
+                subjects.
+              </p>
+            </div>
+            <div
+              class="bg-white p-8 rounded-lg shadow-md text-center reveal border-t-4 border-indigo-500"
+            >
+              <div class="text-5xl text-indigo-600 mb-4">
+                <i class="fa-solid fa-calendar-check"></i>
+              </div>
+              <h3 class="text-2xl font-bold mb-3">3. Book a Session</h3>
+              <p class="text-gray-600">
+                Fill out our booking form, and we will connect you with the
+                teacher to schedule a class.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+      <div class="container mx-auto text-center text-gray-400">
+        <p>&copy; 2025 TutorHub. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      menuBtn.addEventListener("click", () =>
+        mobileMenu.classList.toggle("hidden")
+      );
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) entry.target.classList.add("active");
+          });
+        },
+        { threshold: 0.1 }
+      );
+      document
+        .querySelectorAll(".reveal")
+        .forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
